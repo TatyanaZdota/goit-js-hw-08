@@ -1,0 +1,30 @@
+ul,
+ol {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+a {
+  text-decoration: none;
+  color: currentColor;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.gallery-item {
+  flex-basis: calc((100% - 48px) / 3);
+}
+.gallery-image {
+  transition-duration: 300ms;
+  transition-timing-function: ease-in-out;
+}
+.gallery-image:hover {
+  transform: scale(1.03);
+}
