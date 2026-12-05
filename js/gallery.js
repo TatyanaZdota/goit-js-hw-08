@@ -78,7 +78,6 @@ const markup = images
   )
   .join('');
 galleryEl.innerHTML = markup;
-const galleryImageEl = document.querySelector('.gallery-image');
 galleryEl.addEventListener('click', event => {
   event.preventDefault();
   if (event.target.classList.contains('gallery-image')) {
